@@ -57,6 +57,8 @@
     "smoky-tomato-rice-soup": "🍅",
     "tuscan-white-bean-potato-soup": "🥣",
     "tokyo-style-shortcut-ramen": "🍜",
+    "roast-christmas-goose": "🪿",
+    "wild-rice-stuffed-acorn-squash": "🎃",
   };
   var CAT_EMOJI = {
     "Mains": "🍽️", "Soups & Stews": "🍲", "Chili": "🌶️", "Salads": "🥗",
